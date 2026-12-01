@@ -1,0 +1,5 @@
+{
+  "description": "Small, documented Neovim starter config in Lua for Neovim 0.12+: built-in vim.pack plugin manager, native LSP with Mason, blink.cmp completion, Telescope fuzzy search, Treesitter, formatting and git signs. Every line explained.",
+  "topics": ["neovim", "neovim-config", "nvim", "neovim-lua", "dotfiles", "lua", "lsp", "telescope", "treesitter", "blink-cmp", "mason", "vim", "neovim-starter", "kickstart"],
+  "pages": true
+}

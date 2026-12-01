@@ -1,0 +1,6 @@
+title: "Neovim Starter Config: A Small, Documented Neovim Lua Config with LSP, Completion and Fuzzy Search"
+description: "Small, documented Neovim starter config in Lua for Neovim 0.12+: built-in vim.pack plugin manager, native LSP with Mason, blink.cmp completion, Telescope fuzzy search, Treesitter, formatting and git signs. Every line explained."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
